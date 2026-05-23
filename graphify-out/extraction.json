@@ -1,0 +1,964 @@
+{
+  "nodes": [
+    {
+      "id": "product_booksy_clone",
+      "label": "Booksy Clone Product",
+      "file_type": "document",
+      "source_file": "PRODUCT.md",
+      "source_location": "Product Purpose",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "frontend_only_scope",
+      "label": "Frontend-only School Project Scope",
+      "file_type": "document",
+      "source_file": "PRODUCT.md",
+      "source_location": "Product Purpose",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "polish_ui_copy",
+      "label": "Polish UI Copy",
+      "file_type": "document",
+      "source_file": "PRODUCT.md",
+      "source_location": "Brand Personality",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "normal_user_role",
+      "label": "Normal User Role",
+      "file_type": "document",
+      "source_file": "PRODUCT.md",
+      "source_location": "Users",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "owner_role",
+      "label": "Owner Role",
+      "file_type": "document",
+      "source_file": "PRODUCT.md",
+      "source_location": "Users",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "booking_first_principle",
+      "label": "Booking First Principle",
+      "file_type": "document",
+      "source_file": "PRODUCT.md",
+      "source_location": "Design Principles",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "mocked_data_realism",
+      "label": "Mocked Data Should Feel Real",
+      "file_type": "document",
+      "source_file": "PRODUCT.md",
+      "source_location": "Design Principles",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "booksy_inspiration_boundary",
+      "label": "Booksy Inspiration Boundary",
+      "file_type": "document",
+      "source_file": "PRODUCT.md",
+      "source_location": "Anti-references",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "baseline_accessibility",
+      "label": "Baseline Accessibility Standard",
+      "file_type": "document",
+      "source_file": "PRODUCT.md",
+      "source_location": "Accessibility & Inclusion",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "design_system_seed",
+      "label": "Seed Design System",
+      "file_type": "document",
+      "source_file": "DESIGN.md",
+      "source_location": "Design System",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "practical_calendar_north_star",
+      "label": "Praktyczny Terminarz North Star",
+      "file_type": "document",
+      "source_file": "DESIGN.md",
+      "source_location": "Overview",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "palette_60_30_10",
+      "label": "60-30-10 Palette Rule",
+      "file_type": "document",
+      "source_file": "DESIGN.md",
+      "source_location": "Colors",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "booking_blue_accent",
+      "label": "Booking Blue Accent",
+      "file_type": "document",
+      "source_file": "DESIGN.md",
+      "source_location": "Colors",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "warm_sans_typography",
+      "label": "Warm Sans Typography",
+      "file_type": "document",
+      "source_file": "DESIGN.md",
+      "source_location": "Typography",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "state_only_motion",
+      "label": "State-only Motion",
+      "file_type": "document",
+      "source_file": "DESIGN.md",
+      "source_location": "Overview",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "flat_by_default_elevation",
+      "label": "Flat-by-default Elevation",
+      "file_type": "document",
+      "source_file": "DESIGN.md",
+      "source_location": "Elevation",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "tech_stack",
+      "label": "Frontend Tech Stack",
+      "file_type": "document",
+      "source_file": "TECH.md",
+      "source_location": "Stack",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "tanstack_start_routing",
+      "label": "TanStack Start Routing",
+      "file_type": "document",
+      "source_file": "TECH.md",
+      "source_location": "Frontend / TanStack Start",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "tailwind_shadcn_system",
+      "label": "Tailwind and shadcn/ui System",
+      "file_type": "document",
+      "source_file": "TECH.md",
+      "source_location": "UI System",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "atomic_design_direction",
+      "label": "Atomic Design Direction",
+      "file_type": "document",
+      "source_file": "TECH.md",
+      "source_location": "Component Direction",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "feature_sliced_architecture",
+      "label": "Feature-sliced Architecture",
+      "file_type": "document",
+      "source_file": "TECH.md",
+      "source_location": "Architecture",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "msw_mock_api",
+      "label": "MSW Mock API",
+      "file_type": "document",
+      "source_file": "TECH.md",
+      "source_location": "Mock API and Data",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "mock_auth_roles",
+      "label": "Mock Auth and Roles",
+      "file_type": "document",
+      "source_file": "TECH.md",
+      "source_location": "Authentication",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "formik_zod_validation",
+      "label": "Formik and Zod Validation",
+      "file_type": "document",
+      "source_file": "TECH.md",
+      "source_location": "Forms and Validation",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "core_models",
+      "label": "Core Models",
+      "file_type": "document",
+      "source_file": "TECH.md",
+      "source_location": "Product Domains",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "crudl_contracts",
+      "label": "Mocked CRUDL Endpoint Contracts",
+      "file_type": "document",
+      "source_file": "TECH.md",
+      "source_location": "Endpoint Contracts",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "calendar_availability_endpoint",
+      "label": "Calendar Availability Endpoint",
+      "file_type": "document",
+      "source_file": "TECH.md",
+      "source_location": "Endpoint Contracts",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "service_discovery_filters",
+      "label": "Service Discovery Filters and Sorting",
+      "file_type": "document",
+      "source_file": "TECH.md",
+      "source_location": "Endpoint Contracts",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "opinion_after_completed_visit_rule",
+      "label": "Opinion After Completed Visit Rule",
+      "file_type": "document",
+      "source_file": "TECH.md",
+      "source_location": "Data Rules",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "reservation_status_lifecycle",
+      "label": "Reservation Status Lifecycle",
+      "file_type": "document",
+      "source_file": "TECH.md",
+      "source_location": "Data Rules",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "no_real_backend_architecture",
+      "label": "No Real Backend Architecture",
+      "file_type": "document",
+      "source_file": "TECH.md",
+      "source_location": "Architecture",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "quality_gates",
+      "label": "Quality Gates",
+      "file_type": "document",
+      "source_file": "TECH.md",
+      "source_location": "Quality Gates",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "graphify_usage",
+      "label": "Graphify Usage",
+      "file_type": "document",
+      "source_file": "TECH.md",
+      "source_location": "Graphify",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "agents_repo_rules",
+      "label": "Repo Agent Rules",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "Project Context",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "ask_programmer_rule",
+      "label": "Ask Programmer Before Broad Decisions",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "Project Context",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "graphify_out_workflow",
+      "label": "graphify-out Workflow",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "graphify-out",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "product_booksy_clone",
+      "target": "frontend_only_scope",
+      "relation": "defines_scope",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "PRODUCT.md",
+      "source_location": "Product Purpose",
+      "weight": 1.0
+    },
+    {
+      "source": "product_booksy_clone",
+      "target": "normal_user_role",
+      "relation": "has_role",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "PRODUCT.md",
+      "source_location": "Users",
+      "weight": 1.0
+    },
+    {
+      "source": "product_booksy_clone",
+      "target": "owner_role",
+      "relation": "has_role",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "PRODUCT.md",
+      "source_location": "Users",
+      "weight": 1.0
+    },
+    {
+      "source": "product_booksy_clone",
+      "target": "polish_ui_copy",
+      "relation": "requires_copy_language",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "PRODUCT.md",
+      "source_location": "Brand Personality",
+      "weight": 1.0
+    },
+    {
+      "source": "product_booksy_clone",
+      "target": "booking_first_principle",
+      "relation": "guided_by",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "PRODUCT.md",
+      "source_location": "Design Principles",
+      "weight": 1.0
+    },
+    {
+      "source": "product_booksy_clone",
+      "target": "mocked_data_realism",
+      "relation": "guided_by",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "PRODUCT.md",
+      "source_location": "Design Principles",
+      "weight": 1.0
+    },
+    {
+      "source": "product_booksy_clone",
+      "target": "booksy_inspiration_boundary",
+      "relation": "bounded_by",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "PRODUCT.md",
+      "source_location": "Anti-references",
+      "weight": 1.0
+    },
+    {
+      "source": "product_booksy_clone",
+      "target": "baseline_accessibility",
+      "relation": "requires",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "PRODUCT.md",
+      "source_location": "Accessibility & Inclusion",
+      "weight": 1.0
+    },
+    {
+      "source": "design_system_seed",
+      "target": "product_booksy_clone",
+      "relation": "documents_visual_system_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DESIGN.md",
+      "source_location": "Design System",
+      "weight": 1.0
+    },
+    {
+      "source": "design_system_seed",
+      "target": "practical_calendar_north_star",
+      "relation": "uses_north_star",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DESIGN.md",
+      "source_location": "Overview",
+      "weight": 1.0
+    },
+    {
+      "source": "design_system_seed",
+      "target": "palette_60_30_10",
+      "relation": "uses_color_strategy",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DESIGN.md",
+      "source_location": "Colors",
+      "weight": 1.0
+    },
+    {
+      "source": "palette_60_30_10",
+      "target": "booking_blue_accent",
+      "relation": "allocates_accent_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DESIGN.md",
+      "source_location": "Colors",
+      "weight": 1.0
+    },
+    {
+      "source": "design_system_seed",
+      "target": "warm_sans_typography",
+      "relation": "uses_typography_direction",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DESIGN.md",
+      "source_location": "Typography",
+      "weight": 1.0
+    },
+    {
+      "source": "design_system_seed",
+      "target": "state_only_motion",
+      "relation": "uses_motion_rule",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DESIGN.md",
+      "source_location": "Overview",
+      "weight": 1.0
+    },
+    {
+      "source": "design_system_seed",
+      "target": "flat_by_default_elevation",
+      "relation": "uses_elevation_rule",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DESIGN.md",
+      "source_location": "Elevation",
+      "weight": 1.0
+    },
+    {
+      "source": "booksy_inspiration_boundary",
+      "target": "booking_blue_accent",
+      "relation": "constrains",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DESIGN.md",
+      "source_location": "Colors",
+      "weight": 1.0
+    },
+    {
+      "source": "polish_ui_copy",
+      "target": "design_system_seed",
+      "relation": "applies_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DESIGN.md",
+      "source_location": "Do's and Don'ts",
+      "weight": 1.0
+    },
+    {
+      "source": "tech_stack",
+      "target": "frontend_only_scope",
+      "relation": "implements_scope",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "TECH.md",
+      "source_location": "Stack",
+      "weight": 1.0
+    },
+    {
+      "source": "tech_stack",
+      "target": "tanstack_start_routing",
+      "relation": "includes",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "TECH.md",
+      "source_location": "Stack",
+      "weight": 1.0
+    },
+    {
+      "source": "tech_stack",
+      "target": "tailwind_shadcn_system",
+      "relation": "includes",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "TECH.md",
+      "source_location": "Stack",
+      "weight": 1.0
+    },
+    {
+      "source": "tech_stack",
+      "target": "formik_zod_validation",
+      "relation": "includes",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "TECH.md",
+      "source_location": "Stack",
+      "weight": 1.0
+    },
+    {
+      "source": "tech_stack",
+      "target": "msw_mock_api",
+      "relation": "includes",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "TECH.md",
+      "source_location": "Stack",
+      "weight": 1.0
+    },
+    {
+      "source": "tech_stack",
+      "target": "graphify_usage",
+      "relation": "includes",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "TECH.md",
+      "source_location": "Stack",
+      "weight": 1.0
+    },
+    {
+      "source": "feature_sliced_architecture",
+      "target": "product_booksy_clone",
+      "relation": "organizes",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "TECH.md",
+      "source_location": "Architecture",
+      "weight": 1.0
+    },
+    {
+      "source": "feature_sliced_architecture",
+      "target": "core_models",
+      "relation": "groups_domains_around",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "TECH.md",
+      "source_location": "Code Organization",
+      "weight": 1.0
+    },
+    {
+      "source": "atomic_design_direction",
+      "target": "tailwind_shadcn_system",
+      "relation": "structures_components_from",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "TECH.md",
+      "source_location": "Component Direction",
+      "weight": 1.0
+    },
+    {
+      "source": "tailwind_shadcn_system",
+      "target": "design_system_seed",
+      "relation": "aligns_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "TECH.md",
+      "source_location": "UI System",
+      "weight": 1.0
+    },
+    {
+      "source": "msw_mock_api",
+      "target": "crudl_contracts",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "TECH.md",
+      "source_location": "Mock API and Data",
+      "weight": 1.0
+    },
+    {
+      "source": "msw_mock_api",
+      "target": "mock_auth_roles",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "TECH.md",
+      "source_location": "Mock API and Data",
+      "weight": 1.0
+    },
+    {
+      "source": "msw_mock_api",
+      "target": "calendar_availability_endpoint",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "TECH.md",
+      "source_location": "Mock API and Data",
+      "weight": 1.0
+    },
+    {
+      "source": "msw_mock_api",
+      "target": "service_discovery_filters",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "TECH.md",
+      "source_location": "Mock API and Data",
+      "weight": 1.0
+    },
+    {
+      "source": "core_models",
+      "target": "normal_user_role",
+      "relation": "serves",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "TECH.md",
+      "source_location": "Product Domains",
+      "weight": 1.0
+    },
+    {
+      "source": "core_models",
+      "target": "owner_role",
+      "relation": "serves",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "TECH.md",
+      "source_location": "Product Domains",
+      "weight": 1.0
+    },
+    {
+      "source": "crudl_contracts",
+      "target": "core_models",
+      "relation": "covers",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "TECH.md",
+      "source_location": "Endpoint Contracts",
+      "weight": 1.0
+    },
+    {
+      "source": "calendar_availability_endpoint",
+      "target": "reservation_status_lifecycle",
+      "relation": "supports_booking_flow",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "TECH.md",
+      "source_location": "Endpoint Contracts",
+      "weight": 1.0
+    },
+    {
+      "source": "service_discovery_filters",
+      "target": "booking_first_principle",
+      "relation": "supports",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "TECH.md",
+      "source_location": "Endpoint Contracts",
+      "weight": 1.0
+    },
+    {
+      "source": "opinion_after_completed_visit_rule",
+      "target": "normal_user_role",
+      "relation": "constrains",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "TECH.md",
+      "source_location": "Data Rules",
+      "weight": 1.0
+    },
+    {
+      "source": "opinion_after_completed_visit_rule",
+      "target": "reservation_status_lifecycle",
+      "relation": "depends_on",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "TECH.md",
+      "source_location": "Data Rules",
+      "weight": 1.0
+    },
+    {
+      "source": "mock_auth_roles",
+      "target": "normal_user_role",
+      "relation": "models_access_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "TECH.md",
+      "source_location": "Authentication",
+      "weight": 1.0
+    },
+    {
+      "source": "mock_auth_roles",
+      "target": "owner_role",
+      "relation": "models_access_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "TECH.md",
+      "source_location": "Authentication",
+      "weight": 1.0
+    },
+    {
+      "source": "no_real_backend_architecture",
+      "target": "msw_mock_api",
+      "relation": "requires",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "TECH.md",
+      "source_location": "Architecture",
+      "weight": 1.0
+    },
+    {
+      "source": "quality_gates",
+      "target": "baseline_accessibility",
+      "relation": "checks",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "TECH.md",
+      "source_location": "Quality Gates",
+      "weight": 1.0
+    },
+    {
+      "source": "quality_gates",
+      "target": "polish_ui_copy",
+      "relation": "checks",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "TECH.md",
+      "source_location": "Quality Gates",
+      "weight": 1.0
+    },
+    {
+      "source": "quality_gates",
+      "target": "msw_mock_api",
+      "relation": "checks",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "TECH.md",
+      "source_location": "Quality Gates",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_repo_rules",
+      "target": "product_booksy_clone",
+      "relation": "summarizes",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "AGENTS.md",
+      "source_location": "Project Context",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_repo_rules",
+      "target": "frontend_only_scope",
+      "relation": "enforces",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "AGENTS.md",
+      "source_location": "Project Context",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_repo_rules",
+      "target": "ask_programmer_rule",
+      "relation": "requires",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "AGENTS.md",
+      "source_location": "Project Context",
+      "weight": 1.0
+    },
+    {
+      "source": "agents_repo_rules",
+      "target": "graphify_out_workflow",
+      "relation": "requires",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "AGENTS.md",
+      "source_location": "graphify-out",
+      "weight": 1.0
+    },
+    {
+      "source": "graphify_out_workflow",
+      "target": "graphify_usage",
+      "relation": "supports",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "AGENTS.md",
+      "source_location": "graphify-out",
+      "weight": 1.0
+    },
+    {
+      "source": "graphify_out_workflow",
+      "target": "feature_sliced_architecture",
+      "relation": "supports_analysis_of",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "AGENTS.md",
+      "source_location": "graphify-out",
+      "weight": 1.0
+    },
+    {
+      "source": "practical_calendar_north_star",
+      "target": "booking_first_principle",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.88,
+      "source_file": "DESIGN.md",
+      "source_location": "Overview",
+      "weight": 0.8
+    },
+    {
+      "source": "mocked_data_realism",
+      "target": "msw_mock_api",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "PRODUCT.md",
+      "source_location": "Design Principles",
+      "weight": 0.8
+    },
+    {
+      "source": "booksy_inspiration_boundary",
+      "target": "palette_60_30_10",
+      "relation": "semantically_constrains",
+      "confidence": "INFERRED",
+      "confidence_score": 0.82,
+      "source_file": "DESIGN.md",
+      "source_location": "Colors",
+      "weight": 0.7
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "booking_mvp_flow",
+      "label": "Booking MVP Flow",
+      "nodes": [
+        "service_discovery_filters",
+        "calendar_availability_endpoint",
+        "reservation_status_lifecycle",
+        "normal_user_role"
+      ],
+      "relation": "participate_in",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "PRODUCT.md; TECH.md"
+    },
+    {
+      "id": "owner_management_flow",
+      "label": "Owner Management Flow",
+      "nodes": [
+        "owner_role",
+        "core_models",
+        "crudl_contracts",
+        "mock_auth_roles"
+      ],
+      "relation": "participate_in",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "PRODUCT.md; TECH.md"
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0
+}

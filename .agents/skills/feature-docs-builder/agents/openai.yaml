@@ -1,0 +1,4 @@
+interface:
+  display_name: "Feature Docs Builder"
+  short_description: "Create Booksy-clone feature specs and implementation contracts."
+  default_prompt: "Use $feature-docs-builder to create feature-local docs or an implementation contract for this Booksy-style booking clone."

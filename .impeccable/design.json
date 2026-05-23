@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "project": "Booksy Clone",
+  "source": "product-and-feature-docs",
+  "language": "pl",
+  "northStar": "Praktyczny terminarz",
+  "principles": [
+    "Clean, practical, familiar booking UI.",
+    "Normal-user flows are mobile-first and simple.",
+    "Owner flows are denser but scannable.",
+    "Use Booksy as functional inspiration only, never as a branding source.",
+    "Do not let generated starter code define the design direction."
+  ],
+  "tokens": {
+    "colors": {
+      "background": "oklch(0.985 0.006 255)",
+      "foreground": "oklch(0.21 0.018 255)",
+      "card": "oklch(1 0.002 255)",
+      "primary": "oklch(0.58 0.19 252)",
+      "primaryForeground": "oklch(0.985 0.004 255)",
+      "secondary": "oklch(0.94 0.018 252)",
+      "secondaryForeground": "oklch(0.28 0.04 252)",
+      "muted": "oklch(0.95 0.012 255)",
+      "mutedForeground": "oklch(0.48 0.02 255)",
+      "accent": "oklch(0.92 0.04 252)",
+      "border": "oklch(0.88 0.014 255)",
+      "destructive": "oklch(0.57 0.22 27)"
+    },
+    "typography": {
+      "fontFamily": "Manrope, ui-sans-serif, system-ui, sans-serif",
+      "pageTitle": "28-40px / 1.15 / 800",
+      "sectionHeading": "20-24px / 1.25 / 700",
+      "itemTitle": "16-18px / 1.3 / 700",
+      "body": "16px / 1.6 / 400-500",
+      "label": "14px / 1.4 / 600",
+      "metadata": "12-13px / 1.4 / 500-600"
+    },
+    "radii": {
+      "small": "6px",
+      "medium": "8px",
+      "large": "10px"
+    },
+    "motion": {
+      "duration": "160ms",
+      "easing": "ease",
+      "allowed": ["hover", "focus", "selected", "disabled", "loading"],
+      "avoid": ["page choreography", "decorative entrances", "gradient text", "glassmorphism"]
+    }
+  },
+  "components": [
+    "Button",
+    "Input",
+    "Select",
+    "Badge",
+    "Avatar",
+    "Rating",
+    "SearchField",
+    "FilterChipGroup",
+    "ServiceMetadataRow",
+    "ReservationStatusBadge",
+    "CalendarSlot",
+    "ProviderResultList",
+    "OwnerProfileHeader",
+    "ServiceList",
+    "BookingAvailabilityPicker",
+    "ReservationList",
+    "OpinionList",
+    "OwnerServiceEditor"
+  ],
+  "featureGuidance": {
+    "auth": "Clear normal-vs-owner account choice; owner fields only after owner selection; no real-security claims.",
+    "providerSearch": "Search and filters are first priority; result cards show enough context to compare quickly.",
+    "ownerProfile": "Company, location, hours, services, and opinions should be visible without deep navigation.",
+    "booking": "Mobile-first slot selection with a clear selected-slot summary and confirmation action.",
+    "reservationManagement": "Rows anchor on status and next action; done reservations enable opinions.",
+    "serviceManagement": "Compact owner CRUD forms and lists; avoid decorative grids for management.",
+    "opinions": "Rating/comment creation is gated by completed appointments and must explain eligibility in Polish."
+  }
+}
