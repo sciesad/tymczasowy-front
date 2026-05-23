@@ -12,6 +12,7 @@ export function ensureMockWorker() {
     import('#/features/provider-search/api/provider-search.handlers'),
     import('#/features/booking/api/booking.handlers'),
     import('#/features/reservation-management/api/reservation-management.handlers'),
+    import('#/features/owner-profile/api/owner-profile.handlers'),
   ]).then(
     async ([
       { setupWorker },
@@ -20,6 +21,7 @@ export function ensureMockWorker() {
       { providerSearchHandlers },
       { bookingHandlers },
       { reservationManagementHandlers },
+      { ownerProfileHandlers },
     ]) => {
       const worker = setupWorker(
         ...authHandlers,
@@ -27,6 +29,7 @@ export function ensureMockWorker() {
         ...providerSearchHandlers,
         ...bookingHandlers,
         ...reservationManagementHandlers,
+        ...ownerProfileHandlers,
       )
 
       await worker.start({

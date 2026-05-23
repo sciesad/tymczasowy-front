@@ -504,6 +504,9 @@ function ServiceShell({ aside, main }: { aside: ReactNode; main: ReactNode }) {
           navigation={
             <>
               <NavLink to="/">Wyszukiwarka</NavLink>
+              <NavLink hiddenBelowSm to="/owner/profile">
+                Profil firmy
+              </NavLink>
               <NavLink hiddenBelowSm to="/owner/reservations">
                 Rezerwacje
               </NavLink>

@@ -182,6 +182,9 @@ function ProviderSearchHeader() {
                 <NavLink hiddenBelowSm to="/owner/reservations">
                   Rezerwacje
                 </NavLink>
+                <NavLink hiddenBelowSm to="/owner/profile">
+                  Profil firmy
+                </NavLink>
                 <NavLink hiddenBelowSm to="/owner/services">
                   Moje usługi
                 </NavLink>
@@ -423,10 +426,14 @@ function ProviderResultCard({ result }: { result: ProviderSearchResult }) {
           <CalendarDays aria-hidden="true" className="size-4" />
           Zarezerwuj
         </Link>
-        <Button disabled variant="secondary">
+        <Link
+          className="inline-flex h-11 items-center justify-center gap-2 rounded-md bg-secondary px-4 text-sm font-semibold text-secondary-foreground hover:bg-secondary/80 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+          params={{ ownerId: result.owner.id }}
+          to="/owners/$ownerId"
+        >
           <Store aria-hidden="true" className="size-4" />
-          Profil wkrótce
-        </Button>
+          Profil salonu
+        </Link>
       </div>
     </Panel>
   )

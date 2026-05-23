@@ -9,6 +9,7 @@ type AuthStatus = 'checking' | 'authenticated' | 'unauthenticated'
 type AuthContextValue = {
   login: (payload: LoginPayload) => Promise<PublicUser>
   logout: () => Promise<void>
+  refreshUser: () => Promise<void>
   register: (payload: RegisterPayload) => Promise<PublicUser>
   status: AuthStatus
   user: PublicUser | null
@@ -57,15 +58,22 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     setStatus('unauthenticated')
   }, [])
 
+  const refreshUser = useCallback(async () => {
+    const currentUser = await authApi.getCurrentSession()
+    setUser(currentUser)
+    setStatus(currentUser ? 'authenticated' : 'unauthenticated')
+  }, [])
+
   const value = useMemo(
     () => ({
       login,
       logout,
+      refreshUser,
       register,
       status,
       user,
     }),
-    [login, logout, register, status, user],
+    [login, logout, refreshUser, register, status, user],
   )
 
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>
