@@ -178,10 +178,19 @@ function ProviderSearchHeader() {
         signedIn ? (
           <>
             {user.type === 'owner' ? (
-              <NavLink hiddenBelowSm to="/owner/services">
-                Moje usługi
+              <>
+                <NavLink hiddenBelowSm to="/owner/reservations">
+                  Rezerwacje
+                </NavLink>
+                <NavLink hiddenBelowSm to="/owner/services">
+                  Moje usługi
+                </NavLink>
+              </>
+            ) : (
+              <NavLink hiddenBelowSm to="/reservations">
+                Moje rezerwacje
               </NavLink>
-            ) : null}
+            )}
             <Badge tone="primary">{user.type === 'owner' ? 'Właściciel' : 'Klient'}</Badge>
             <Button size="sm" variant="ghost" onClick={handleLogout}>
               <LogOut aria-hidden="true" className="size-4" />

@@ -9,12 +9,19 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as ReservationsRouteImport } from './routes/reservations'
 import { Route as RegisterRouteImport } from './routes/register'
 import { Route as LoginRouteImport } from './routes/login'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as OwnerServicesRouteImport } from './routes/owner/services'
+import { Route as OwnerReservationsRouteImport } from './routes/owner/reservations'
 import { Route as BookServiceIdRouteImport } from './routes/book/$serviceId'
 
+const ReservationsRoute = ReservationsRouteImport.update({
+  id: '/reservations',
+  path: '/reservations',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const RegisterRoute = RegisterRouteImport.update({
   id: '/register',
   path: '/register',
@@ -35,6 +42,11 @@ const OwnerServicesRoute = OwnerServicesRouteImport.update({
   path: '/owner/services',
   getParentRoute: () => rootRouteImport,
 } as any)
+const OwnerReservationsRoute = OwnerReservationsRouteImport.update({
+  id: '/owner/reservations',
+  path: '/owner/reservations',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const BookServiceIdRoute = BookServiceIdRouteImport.update({
   id: '/book/$serviceId',
   path: '/book/$serviceId',
@@ -45,14 +57,18 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/login': typeof LoginRoute
   '/register': typeof RegisterRoute
+  '/reservations': typeof ReservationsRoute
   '/book/$serviceId': typeof BookServiceIdRoute
+  '/owner/reservations': typeof OwnerReservationsRoute
   '/owner/services': typeof OwnerServicesRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/login': typeof LoginRoute
   '/register': typeof RegisterRoute
+  '/reservations': typeof ReservationsRoute
   '/book/$serviceId': typeof BookServiceIdRoute
+  '/owner/reservations': typeof OwnerReservationsRoute
   '/owner/services': typeof OwnerServicesRoute
 }
 export interface FileRoutesById {
@@ -60,7 +76,9 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/login': typeof LoginRoute
   '/register': typeof RegisterRoute
+  '/reservations': typeof ReservationsRoute
   '/book/$serviceId': typeof BookServiceIdRoute
+  '/owner/reservations': typeof OwnerReservationsRoute
   '/owner/services': typeof OwnerServicesRoute
 }
 export interface FileRouteTypes {
@@ -69,16 +87,27 @@ export interface FileRouteTypes {
     | '/'
     | '/login'
     | '/register'
+    | '/reservations'
     | '/book/$serviceId'
+    | '/owner/reservations'
     | '/owner/services'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/login' | '/register' | '/book/$serviceId' | '/owner/services'
+  to:
+    | '/'
+    | '/login'
+    | '/register'
+    | '/reservations'
+    | '/book/$serviceId'
+    | '/owner/reservations'
+    | '/owner/services'
   id:
     | '__root__'
     | '/'
     | '/login'
     | '/register'
+    | '/reservations'
     | '/book/$serviceId'
+    | '/owner/reservations'
     | '/owner/services'
   fileRoutesById: FileRoutesById
 }
@@ -86,12 +115,21 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   LoginRoute: typeof LoginRoute
   RegisterRoute: typeof RegisterRoute
+  ReservationsRoute: typeof ReservationsRoute
   BookServiceIdRoute: typeof BookServiceIdRoute
+  OwnerReservationsRoute: typeof OwnerReservationsRoute
   OwnerServicesRoute: typeof OwnerServicesRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/reservations': {
+      id: '/reservations'
+      path: '/reservations'
+      fullPath: '/reservations'
+      preLoaderRoute: typeof ReservationsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/register': {
       id: '/register'
       path: '/register'
@@ -120,6 +158,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof OwnerServicesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/owner/reservations': {
+      id: '/owner/reservations'
+      path: '/owner/reservations'
+      fullPath: '/owner/reservations'
+      preLoaderRoute: typeof OwnerReservationsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/book/$serviceId': {
       id: '/book/$serviceId'
       path: '/book/$serviceId'
@@ -134,7 +179,9 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   LoginRoute: LoginRoute,
   RegisterRoute: RegisterRoute,
+  ReservationsRoute: ReservationsRoute,
   BookServiceIdRoute: BookServiceIdRoute,
+  OwnerReservationsRoute: OwnerReservationsRoute,
   OwnerServicesRoute: OwnerServicesRoute,
 }
 export const routeTree = rootRouteImport

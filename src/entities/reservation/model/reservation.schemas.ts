@@ -66,6 +66,14 @@ export const reservationsListSuccessSchema = z.object({
   items: z.array(reservationListItemSchema),
 })
 
+export const reservationSuccessSchema = z.object({
+  reservation: reservationSchema,
+})
+
+export const reservationItemSuccessSchema = z.object({
+  item: reservationListItemSchema,
+})
+
 export const reservationErrorSchema = z.object({
   message: z.string(),
   fieldErrors: z.record(z.string(), z.string()).optional(),

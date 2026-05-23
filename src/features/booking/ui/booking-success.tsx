@@ -52,9 +52,9 @@ export function BookingSuccess({ onBookAgain, owner, reservation, service }: Boo
       <div className="mt-6 grid gap-2 sm:grid-cols-2">
         <Link
           className="inline-flex h-11 items-center justify-center rounded-md bg-primary px-4 text-sm font-semibold text-primary-foreground hover:bg-primary/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
-          to="/"
+          to="/reservations"
         >
-          Wróć do wyszukiwarki
+          Moje rezerwacje
         </Link>
         <Button onClick={onBookAgain} variant="secondary">
           Wybierz inny termin

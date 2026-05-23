@@ -501,7 +501,14 @@ function ServiceShell({ aside, main }: { aside: ReactNode; main: ReactNode }) {
     <PageShell
       header={
         <AppHeader
-          navigation={<NavLink to="/">Wróć do aplikacji</NavLink>}
+          navigation={
+            <>
+              <NavLink to="/">Wyszukiwarka</NavLink>
+              <NavLink hiddenBelowSm to="/owner/reservations">
+                Rezerwacje
+              </NavLink>
+            </>
+          }
           title="Zarządzanie usługami"
         />
       }

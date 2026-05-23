@@ -15,6 +15,7 @@ export {
   reservationSchema,
   reservationStatusSchema,
   reservationsListSuccessSchema,
+  reservationItemSuccessSchema,
   reservationSuccessSchema,
   reservationUpdatePayloadSchema,
 } from './model/reservation.schemas'

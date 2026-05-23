@@ -48,6 +48,9 @@ export function BookingPage({ initialDate, initialStartTime, serviceId }: Bookin
           navigation={
             <>
               <NavLink to="/">Wyszukiwarka</NavLink>
+              <NavLink hiddenBelowSm to="/reservations">
+                Moje rezerwacje
+              </NavLink>
               <NavLink to="/login" variant="primary">
                 Zaloguj
               </NavLink>
