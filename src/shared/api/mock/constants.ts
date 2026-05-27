@@ -1,6 +1,0 @@
-export const mockAuthSessionStorageKey = 'booksy-clone.auth.session-id'
-export const mockSessionHeader = 'x-mock-session-id'
-export const mockUsersStorageKey = 'booksy-clone.mock.users'
-export const mockSessionsStorageKey = 'booksy-clone.mock.sessions'
-export const mockServicesStorageKey = 'booksy-clone.mock.services'
-export const mockReservationsStorageKey = 'booksy-clone.mock.reservations'

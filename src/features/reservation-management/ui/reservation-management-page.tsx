@@ -17,7 +17,13 @@ import { Badge } from '#/components/ui/badge'
 import { Button } from '#/components/ui/button'
 import { EmptyState, ErrorState, FormMessage, SkeletonPanel } from '#/components/feedback'
 import { AppHeader, PageShell, Panel } from '#/components/layout'
-import { NavLink } from '#/components/navigation'
+import {
+  HeaderNavigation,
+  customerReservationsNavItem,
+  ownerReservationsNavItem,
+  ownerServicesNavItem,
+  searchNavItem,
+} from '#/components/navigation'
 
 import * as reservationApi from '../api/reservation-management.api'
 import { getReservationManagementMessage } from '../lib/reservation-management-errors'
@@ -496,23 +502,15 @@ function ReservationsShell({
       header={
         <AppHeader
           navigation={
-            <>
-              <NavLink to="/">Wyszukiwarka</NavLink>
-              {view === 'owner' ? (
-                <>
-                  <NavLink hiddenBelowSm to="/owner/reservations">
-                    Rezerwacje
-                  </NavLink>
-                  <NavLink hiddenBelowSm to="/owner/services">
-                    Usługi
-                  </NavLink>
-                </>
-              ) : (
-                <NavLink hiddenBelowSm to="/reservations">
-                  Moje rezerwacje
-                </NavLink>
-              )}
-            </>
+            <HeaderNavigation
+              menuItems={
+                view === 'owner'
+                  ? [ownerReservationsNavItem, ownerServicesNavItem]
+                  : [customerReservationsNavItem]
+              }
+              menuLabel={view === 'owner' ? 'Panel właściciela' : 'Twoje konto'}
+              primaryItems={[searchNavItem]}
+            />
           }
           title={title}
         />

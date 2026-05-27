@@ -33,7 +33,7 @@ export function Panel({
     <Element
       {...props}
       className={cn(
-        'rounded-lg border border-border bg-card text-card-foreground shadow-sm',
+        'rounded-lg border border-border bg-card text-card-foreground',
         paddingClass[padding],
         border === 'dashed' && 'border-dashed',
         intent === 'danger' && 'border-destructive/25',

@@ -7,7 +7,6 @@ export {
   reservationStatusLabel,
   reservationStatusTone,
 } from './lib/reservation-format'
-export { reservationFixtures } from './model/reservation.fixtures'
 export {
   reservationCreatePayloadSchema,
   reservationErrorSchema,

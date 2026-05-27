@@ -14,7 +14,12 @@ import { Badge } from '#/components/ui/badge'
 import { Button } from '#/components/ui/button'
 import { EmptyState, ErrorState, FormMessage, SkeletonPanel } from '#/components/feedback'
 import { AppHeader, PageShell, Panel } from '#/components/layout'
-import { NavLink } from '#/components/navigation'
+import {
+  HeaderNavigation,
+  NavLink,
+  customerReservationsNavItem,
+  searchNavItem,
+} from '#/components/navigation'
 
 import * as bookingApi from '../api/booking.api'
 import type { BookingContextResponse } from '../api/booking.api'
@@ -46,15 +51,16 @@ export function BookingPage({ initialDate, initialStartTime, serviceId }: Bookin
       header={
         <AppHeader
           navigation={
-            <>
-              <NavLink to="/">Wyszukiwarka</NavLink>
-              <NavLink hiddenBelowSm to="/reservations">
-                Moje rezerwacje
-              </NavLink>
-              <NavLink to="/login" variant="primary">
-                Zaloguj
-              </NavLink>
-            </>
+            <HeaderNavigation
+              menuItems={[customerReservationsNavItem]}
+              menuLabel="Rezerwacja"
+              primaryItems={[searchNavItem]}
+              trailing={
+                <NavLink to="/login" variant="primary">
+                  Zaloguj
+                </NavLink>
+              }
+            />
           }
           title="Rezerwacja terminu"
         />

@@ -2,7 +2,7 @@
 
 ## Project Context
 
-This project is a simple Booksy-style booking clone for a school project. It is frontend-only for now and uses mocked data through MSW instead of real backend endpoints.
+This project is a simple Booksy-style booking clone for a school project. The React frontend talks to the Spring backend over HTTP (`VITE_API_URL`, default `http://localhost:8080`).
 
 The product supports two user types:
 
@@ -11,7 +11,7 @@ The product supports two user types:
 
 The UI copy should be Polish by default. The product should feel clean and practical. It may be functionally inspired by Booksy, but it must not copy Booksy branding, assets, or visual identity directly.
 
-Do not add real-backend-specific architecture to this project. Backend behavior is mocked with MSW for now.
+Prefer browser-side `fetch` to the backend base URL. Do not reintroduce MSW unless the programmer explicitly asks for offline mocks again.
 
 When a task is broad, unclear, or asks to solve an unknown product/design/architecture problem, ask the programmer for clarification before making large decisions. This is especially important for feature boundaries, shared code limits, product behavior, and UI direction.
 
@@ -91,7 +91,7 @@ Technical architecture and stack.
 
 Read this before implementation or architecture changes. It defines:
 
-- Stack: TypeScript, React, TanStack Start, Vite, Tailwind CSS, shadcn/ui, Formik, Zod, MSW, Graphify.
+- Stack: TypeScript, React, TanStack Start, Vite, Tailwind CSS, shadcn/ui, Formik, Zod, Graphify.
 - Feature-sliced architecture direction.
 - Atomic Design and design-system API rules.
 - Mock auth and role-flow expectations.
@@ -161,6 +161,20 @@ Important rules:
 - Start from pages and user flows.
 - Extract shared code only when reuse, ownership, or complexity justifies it.
 - Ask the programmer before deciding ambiguous slice boundaries, sharing limits, or import strictness.
+
+### connect-backend-endpoint
+
+Use when replacing an existing MSW-backed frontend endpoint with a real Spring backend endpoint.
+
+Important rules:
+
+- Work one endpoint family at a time.
+- Keep changes in the owning feature API slice unless reuse or architecture pressure is clear.
+- Prefer browser-side `fetch` to `VITE_API_URL ?? 'http://localhost:8080'`; do not add TanStack API routes or SSR proxy routes unless explicitly requested.
+- Do not add MSW handlers when migrating additional endpoints.
+- Normalize backend numeric IDs to frontend string IDs in feature API adapters.
+- Add narrow backend CORS and contract fixes only for the migrated endpoint family.
+- Verify with frontend build/lint, Docker backend rebuild, HTTP smoke tests, and `graphify update .`.
 
 ## Architecture Defaults
 

@@ -1,7 +1,6 @@
 import { Link, useNavigate } from '@tanstack/react-router'
 import { useFormik } from 'formik'
-import { Check, CalendarDays, UserRound, Building2 } from 'lucide-react'
-import type { ReactNode } from 'react'
+import { CalendarDays, UserRound, Building2 } from 'lucide-react'
 import { useState } from 'react'
 import type { ZodType } from 'zod'
 
@@ -57,8 +56,8 @@ export function AuthPage({ mode, redirectTo }: AuthPageProps) {
 
   return (
     <PageShell header={<AuthHeader />} layout="stack">
-      <section className="grid flex-1 items-center gap-6 lg:grid-cols-[minmax(0,1fr)_22rem]">
-        <div className="mx-auto w-full max-w-md">
+      <section className="flex flex-1 items-center justify-center">
+        <div className="w-full max-w-md">
           {signedIn ? (
             <AlreadySignedInPanel redirectTo={redirectTo} user={user} />
           ) : mode === 'login' ? (
@@ -67,7 +66,6 @@ export function AuthPage({ mode, redirectTo }: AuthPageProps) {
             <RegisterForm redirectTo={redirectTo} />
           )}
         </div>
-        <AuthContextPanel status={status} user={user} />
       </section>
     </PageShell>
   )
@@ -93,7 +91,7 @@ function AlreadySignedInPanel({
       await navigate({ href: redirectTo })
       return
     }
-    await navigate({ to: '/' })
+    await navigate({ to: '/', search: {} })
   }
 
   return (
@@ -146,7 +144,7 @@ function LoginForm({ redirectTo }: { redirectTo?: string }) {
         if (redirectTo) {
           await navigate({ href: redirectTo })
         } else {
-          await navigate({ to: '/' })
+          await navigate({ to: '/', search: {} })
         }
       } catch (error) {
         setFormError(getAuthMessage(error, 'Nie udało się zalogować. Spróbuj ponownie.'))
@@ -238,7 +236,7 @@ function RegisterForm({ redirectTo }: { redirectTo?: string }) {
         if (redirectTo) {
           await navigate({ href: redirectTo })
         } else {
-          await navigate({ to: '/' })
+          await navigate({ to: '/', search: {} })
         }
       } catch (error) {
         setFormError(getAuthMessage(error, 'Nie udało się utworzyć konta. Spróbuj ponownie.'))
@@ -426,44 +424,5 @@ function RegisterForm({ redirectTo }: { redirectTo?: string }) {
       </p>
       </form>
     </Panel>
-  )
-}
-
-function AuthContextPanel({ status, user }: Pick<ReturnType<typeof useAuth>, 'status' | 'user'>) {
-  const signedIn = status === 'authenticated' && user
-
-  return (
-    <Panel element="aside">
-      <div className="flex items-center justify-between gap-3">
-        <h2 className="text-lg font-bold">Po zalogowaniu</h2>
-        <Badge tone={signedIn ? 'primary' : 'neutral'}>{signedIn ? 'Sesja aktywna' : 'Brak sesji'}</Badge>
-      </div>
-      <div className="mt-5 grid gap-3">
-        <ContextRow checked label="Publiczne wyszukiwanie usług" />
-        <ContextRow checked={Boolean(signedIn)} label="Moje rezerwacje" />
-        <ContextRow checked={user?.type === 'owner'} label="Panel firmy i usługi" />
-      </div>
-      <div className="mt-5 rounded-md bg-secondary p-4 text-sm leading-6 text-muted-foreground">
-        {signedIn
-          ? `${user.first_name} ${user.last_name}, konto: ${user.type === 'owner' ? 'właściciel' : 'klient'}.`
-          : 'Konta testowe: anna@example.com oraz marek@example.com, hasło password123.'}
-      </div>
-    </Panel>
-  )
-}
-
-function ContextRow({ checked, label }: { checked: boolean; label: string }) {
-  return (
-    <div className="flex items-center gap-3 rounded-md border border-border px-3 py-2">
-      <span
-        className={[
-          'inline-flex size-6 items-center justify-center rounded-md border',
-          checked ? 'border-primary bg-accent text-primary' : 'border-border bg-muted text-muted-foreground',
-        ].join(' ')}
-      >
-        <Check aria-hidden="true" className="size-3.5" />
-      </span>
-      <span className="text-sm font-semibold">{label}</span>
-    </div>
   )
 }

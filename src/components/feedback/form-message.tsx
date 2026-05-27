@@ -18,7 +18,10 @@ const toneClass: Record<FormMessageTone, string> = {
 export function FormMessage({ children, tone }: FormMessageProps) {
   return (
     <Alert
-      className={cn('rounded-md px-3 py-2 font-semibold', toneClass[tone])}
+      className={cn(
+        'grid-cols-[1fr] rounded-md px-3 py-2 font-semibold',
+        toneClass[tone],
+      )}
       variant={tone === 'danger' ? 'destructive' : 'default'}
     >
       <AlertDescription className="col-start-1 text-sm">{children}</AlertDescription>

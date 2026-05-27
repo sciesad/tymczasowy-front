@@ -81,4 +81,3 @@ Handler must verify current user is normal and has at least one `done` reservati
 - Tests: rating schema, eligibility helper, and MSW handler behavior when test setup exists.
 - Manual browser checks: owner with opinions, no opinions, eligible create, ineligible create, edit own opinion.
 - MSW/mock API checks: no done reservation, wrong owner, owner current user, edit another user's opinion.
-

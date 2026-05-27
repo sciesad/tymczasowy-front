@@ -14,7 +14,11 @@ import { FormMessage, SkeletonPanel } from '#/components/feedback'
 import { FilterChip } from '#/components/filter'
 import { TextAreaField, TextField } from '#/components/field'
 import { AppHeader, PageShell, Panel } from '#/components/layout'
-import { NavLink } from '#/components/navigation'
+import {
+  HeaderNavigation,
+  ownerServicesNavItem,
+  searchNavItem,
+} from '#/components/navigation'
 
 import { updateOwnerProfile } from '../api/owner-profile.api'
 import { getOwnerProfileFieldErrors, getOwnerProfileMessage } from '../lib/owner-profile-errors'
@@ -307,12 +311,11 @@ function EditHeader() {
   return (
     <AppHeader
       navigation={
-        <>
-          <NavLink to="/">Wyszukiwarka</NavLink>
-          <NavLink hiddenBelowSm to="/owner/services">
-            Moje usługi
-          </NavLink>
-        </>
+        <HeaderNavigation
+          menuItems={[ownerServicesNavItem]}
+          menuLabel="Panel właściciela"
+          primaryItems={[searchNavItem]}
+        />
       }
       title="Profil firmy"
     />

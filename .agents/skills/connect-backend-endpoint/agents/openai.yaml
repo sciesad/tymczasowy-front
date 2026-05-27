@@ -1,0 +1,4 @@
+interface:
+  display_name: "Connect Backend Endpoint"
+  short_description: "Swap an MSW endpoint to the real backend."
+  default_prompt: "Przepnij kolejny endpoint z MSW na realny backend zgodnie z projektem."

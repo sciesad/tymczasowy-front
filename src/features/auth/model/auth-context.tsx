@@ -24,14 +24,24 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     let ignore = false
 
-    authApi.getCurrentSession().then((currentUser) => {
-      if (ignore) {
-        return
-      }
+    authApi
+      .getCurrentSession()
+      .then((currentUser) => {
+        if (ignore) {
+          return
+        }
 
-      setUser(currentUser)
-      setStatus(currentUser ? 'authenticated' : 'unauthenticated')
-    })
+        setUser(currentUser)
+        setStatus(currentUser ? 'authenticated' : 'unauthenticated')
+      })
+      .catch(() => {
+        if (ignore) {
+          return
+        }
+
+        setUser(null)
+        setStatus('unauthenticated')
+      })
 
     return () => {
       ignore = true

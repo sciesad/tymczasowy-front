@@ -1,3 +1,6 @@
+export { ProviderResultCard } from './ui/provider-result-card'
+export { ProviderSearchFiltersPanel } from './ui/provider-search-filters-panel'
+export { ProviderSearchHeader } from './ui/provider-search-header'
 export { ProviderSearchPage } from './ui/provider-search-page'
 export { defaultProviderSearchQuery } from './model/provider-search.constants'
 export { providerSearchQuerySchema } from './model/provider-search.schemas'

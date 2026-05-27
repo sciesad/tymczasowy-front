@@ -86,6 +86,7 @@ Acceptance:
 
 ## Open Questions
 
-- [ ] Can a normal user create multiple opinions for the same owner if they had multiple completed appointments, or only one opinion per owner?
-- [ ] Should comment be required, or is rating-only allowed?
-
+- [x] Can a normal user create multiple opinions for the same owner if they had multiple completed appointments, or only one opinion per owner?
+  - Decision: one opinion per owner. Later completed appointments let the user edit the existing opinion.
+- [x] Should comment be required, or is rating-only allowed?
+  - Decision: comment is required.

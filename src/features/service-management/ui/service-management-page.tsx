@@ -22,7 +22,12 @@ import { Button } from '#/components/ui/button'
 import { EmptyState, ErrorState, FormMessage, SkeletonPanel } from '#/components/feedback'
 import { SelectField, TextAreaField, TextField } from '#/components/field'
 import { AppHeader, PageShell, Panel } from '#/components/layout'
-import { NavLink } from '#/components/navigation'
+import {
+  HeaderNavigation,
+  ownerProfileNavItem,
+  ownerReservationsNavItem,
+  searchNavItem,
+} from '#/components/navigation'
 
 import * as serviceApi from '../api/service-management.api'
 import { getServiceFieldErrors, getServiceMessage } from '../lib/service-management-errors'
@@ -502,15 +507,11 @@ function ServiceShell({ aside, main }: { aside: ReactNode; main: ReactNode }) {
       header={
         <AppHeader
           navigation={
-            <>
-              <NavLink to="/">Wyszukiwarka</NavLink>
-              <NavLink hiddenBelowSm to="/owner/profile">
-                Profil firmy
-              </NavLink>
-              <NavLink hiddenBelowSm to="/owner/reservations">
-                Rezerwacje
-              </NavLink>
-            </>
+            <HeaderNavigation
+              menuItems={[ownerProfileNavItem, ownerReservationsNavItem]}
+              menuLabel="Panel właściciela"
+              primaryItems={[searchNavItem]}
+            />
           }
           title="Zarządzanie usługami"
         />

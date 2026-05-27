@@ -1,4 +1,7 @@
 export { EmptyState } from './empty-state'
 export { ErrorState } from './error-state'
 export { FormMessage } from './form-message'
+export { InitialsAvatar } from './initials-avatar'
+export { ListSummary } from './list-summary'
+export { RatingDisplay } from './rating-display'
 export { SkeletonPanel, SkeletonResultCard } from './skeleton-panel'

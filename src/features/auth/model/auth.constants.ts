@@ -1,7 +1,5 @@
 import type { WorkingDay } from './auth.types'
-import { mockAuthSessionStorageKey } from '#/shared/api/mock/constants'
-
-export const authSessionStorageKey = mockAuthSessionStorageKey
+export { authSessionStorageKey } from '#/shared/api/session'
 
 export const workingDayOptions: Array<{ label: string; value: WorkingDay }> = [
   { label: 'Pon', value: 'monday' },

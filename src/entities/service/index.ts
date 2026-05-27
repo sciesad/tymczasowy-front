@@ -1,6 +1,5 @@
 export { formatDuration, formatPrice, reservationCountLabel } from './lib/service-format'
 export { serviceCategoryOptions, serviceDurationOptions } from './model/service.constants'
-export { serviceFixtures } from './model/service.fixtures'
 export {
   serviceCategorySchema,
   serviceErrorSchema,

@@ -1,10 +1,16 @@
 import { z } from 'zod'
 
+import { opinionSummarySchema } from '#/entities/opinion'
 import { serviceCategorySchema } from '#/entities/service'
 
 export const providerSearchCategorySchema = serviceCategorySchema
 
-export const providerSearchSortSchema = z.enum(['relevance', 'rating_desc', 'price_asc', 'price_desc'])
+export const providerSearchSortSchema = z.enum([
+  'relevance',
+  'rating_desc',
+  'price_asc',
+  'price_desc',
+])
 
 export const providerSearchQuerySchema = z.object({
   category: z.string().catch(''),
@@ -14,11 +20,6 @@ export const providerSearchQuerySchema = z.object({
   page_size: z.coerce.number().int().min(1).max(50).catch(10),
   search: z.string().catch(''),
   sort: providerSearchSortSchema.catch('relevance'),
-})
-
-export const opinionSummarySchema = z.object({
-  average_rate: z.number().nullable(),
-  count: z.number().int().min(0),
 })
 
 export const publicServiceSummarySchema = z.object({

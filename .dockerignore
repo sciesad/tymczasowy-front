@@ -1,0 +1,14 @@
+node_modules
+.output
+dist
+.git
+.gitignore
+.cursor
+.agents
+graphify-out
+coverage
+*.md
+!README.md
+.env
+.env.*
+!.env.example
